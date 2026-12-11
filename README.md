@@ -86,8 +86,7 @@ All source code used to generate the results and figures in the paper for the AD
 3. Run all lines sequentially.
 
 
-## Status
-This repository accompanies the research paper submitted to Physica A: Statistical Mechanics and its Applications.
+
 
 ## PSEi Data Availability
 The historical Philippine Stock Exchange Index (PSEi) data from January 2000 to December 2024 used in this study were obtained upon request from the Philippine Stock Exchange Inc. The PSE Inc. approved the use the requested data for our research. Please, see the disclaimer below.
